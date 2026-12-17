@@ -1,43 +1,43 @@
-<!-- Reach me: hasanabdiwasac@gmail.com — bug reports also welcome -->
-
 # Abdiwasac Adnan
 
-Full-stack engineer. I turn caffeine into merge conflicts and mobile-money apps for the Horn of Africa.
+Software engineer in Berbera, Somaliland. I build AI and fintech products that keep working when the internet doesn't.
 
-## About
+**[abdiwasac.com](https://abdiwasac.com)** has a working terminal. Try `sudo hire abdiwasac`.
 
-I mostly do backend architecture, system integration, and getting two APIs that hate each other to cooperate. I also put LLMs into production and then explain to everyone why the LLM said that.
+## What I've built
 
-One rule per project: *did this actually make someone's work easier?* If not, I've built a very elegant paperweight. I ship boring code — the exciting kind pages you at 3 a.m. Offline-first by default, because the internet here has commitment issues.
+**[Layli](https://layli.me)**: lesson plans and marked homework, made from the textbooks teachers already use. I led the team at Loola AI.
+- 20K+ downloads of Caalim, the student app
+- 1st place and $15,000 at the Tech Expo Somaliland 2025 hackathon
+- Somaliland National Tech Award, 2025
 
-## Tech
+**[ZaDahab](https://zadahab.abdiwasac.com)**: turns eDahab and Zaad texts into a clear picture of where your money goes. Solo build, 30+ users.
 
-- **Speak fluently** — TypeScript, JavaScript, Python, C#, PHP, Bash (under duress)
-- **Web & mobile** — React, Next.js, React Native, .NET MAUI, Tailwind (yes, it's just CSS; no, I won't stop)
-- **Backend & data** — Node.js, NestJS, Express, PostgreSQL, MongoDB, SQL Server
-- **Ops** — Docker ("works in the container"), Git, Linux, Postman
+**[zadahab-local](https://github.com/abdiwasac21/zadahab-local)**: the same idea, running entirely on your Mac. Open source, offline, and nothing leaves the laptop.
 
-## What I build
+## Now
 
-- **Web apps** that stay fast until someone opens DevTools.
-- **Mobile apps** that sync reliably — or apologize nicely when they don't.
-- **Backend integrations** — idempotency, retries, and the 14 edge cases nobody mentioned in the meeting.
-- **Fintech & AI** — mobile-money tooling for a market global platforms forgot, plus LLM features that are 95% prompt wrangling and 5% pretending I planned it.
+- IT Trainee at DP World Berbera, GROW Programme
+- Adding AI spending summaries to ZaDahab
+- Learning data engineering and ML, the long way
+
+## Tools
+
+- **Languages:** TypeScript, JavaScript, Python, C#, PHP, Bash (under duress)
+- **Backend and data:** Node.js, NestJS, FastAPI, PostgreSQL, MongoDB, SQL Server
+- **Web and mobile:** React, Next.js, React Native, .NET MAUI, Tailwind
+- **AI:** LLM integration, Ollama, and explaining why the LLM said that
 
 ## How I work
 
-- Make it work, then right, then fast. Usually still stuck on step one.
-- Boring code is good code. Save the cleverness for architecture, not the one-liner nobody can read.
-- Code is read more than it's written — mostly by future me, cursing past me.
-- `git commit -m "fix"` — the third one today.
-- Trust the tests, not the vibes. The vibes lie.
+- Did this make someone's work easier? If not, I've built an elegant paperweight.
+- Boring code is good code. The exciting kind pages you at 3 a.m.
+- Offline-first, because the internet here has commitment issues.
 
-## Contact
+## Say hello
 
-Open to freelance work, OSS collaboration, and arguments about tabs vs spaces (I'm right).
+Open to remote and freelance work, and to arguments about tabs vs spaces (I'm right).
 
-- Email — hasanabdiwasac@gmail.com
-- LinkedIn — [abdiwasac-hasan](https://linkedin.com/in/abdiwasac-hasan-73851026a)
-- X — [@abdiwasach](https://x.com/abdiwasach)
+[Email](mailto:hasanabdiwasac@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdiwasac-hasan-73851026a) · [X](https://x.com/abdiwasach)
 
 <sub>It works on my machine. 🚀</sub>
