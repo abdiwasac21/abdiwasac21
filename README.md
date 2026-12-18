@@ -42,4 +42,4 @@ KPI dashboards, an operations chatbot that answers questions about Excel reports
 - Offline-first, because the internet here has commitment issues.
 
 
-[Email](mailto:hasanabdiwasac@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdiwasac-hasan) · [X](https://x.com/abdiwasach)
+[Email](mailto:hasanabdiwasac@gmail.com) · [LinkedIn](https://www.www.linkedin.com/in/abdiwasac-adnan) · [X](https://x.com/abdiwasach)
